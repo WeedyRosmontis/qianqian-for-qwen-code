@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941"><defs>
+ <radialGradient id="stone" cx=".36" cy=".31" r=".72"><stop stop-color="#6867ac"/><stop offset=".86" stop-color="#373779"/><stop offset="1" stop-color="#41457e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="pearl" x2=".28" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#dedfff"/></linearGradient>
+ <path id="blade" d="M-29 -43 L-17 -64 Q-14 -69 -7 -69 H-1 Q5 -69 8 -64 L14 -54 H54 Q61 -54 64 -48 L69 -39 Q72 -34 69 -29 L64 -20 Q61 -15 55 -15 H-10 Q-17 -15 -21 -21 L-29 -34 Q-32 -38 -29 -43Z"/>
+ <g id="badge"><circle r="96" fill="url(#stone)"/><g fill="url(#pearl)" opacity="0.91"><use href="#blade"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/></g></g>
+ </defs><g transform="translate(1213.6 199.6) rotate(13.6) scale(0.28300000000000003 0.304) rotate(-9.6)"><use href="#badge"/></g><g transform="translate(1360 764)"><clipPath id="bow"><path d="M-36 -35H-8Q-5 -11 30 -22V35H-36Z"/></clipPath><g clip-path="url(#bow)"><use href="#badge" transform="scale(0.29 0.29) rotate(5)"/></g></g></svg>

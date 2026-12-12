@@ -1,0 +1,12 @@
+千千 · Qianqian for Qwen Code
+Independent community project, 2026 WeedyRosmontis.
+Code is released under Apache-2.0 except where separately noted.
+Includes modifications to the Qwen Code Web Shell (patches in src/).
+Qwen Code © Qwen Team and contributors, Apache-2.0, https://github.com/QwenLM/qwen-code
+The bundled Three.js runtime in theme/qq-fan33.js is MIT licensed.
+See fan/THREE-LICENSE.txt. Upstream components retain their own licenses.
+All artwork, screenshots and brand marks are excluded from the code license.
+Some illustrations were created with generative tools and edited for this theme.
+收藏卡面来自网络，原作者及原始链接待补充。未确认单独的再分发授权。
+涉及 theme/qq-stars.png、theme/thumb32-stars.webp 及截图中相应部分。
+该作品不在代码开源许可内，欢迎通过仓库 Issues 联系补充署名或处理。

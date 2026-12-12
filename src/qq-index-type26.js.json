@@ -1,0 +1,503 @@
+{
+ "source": "index-Dg1nCRXP.js",
+ "target": "qq-index-type26.js",
+ "sha256": "08733156459b4734c4cf75aacf3c323e5c16a83272c7a746a1a716829ee61f2f",
+ "result": "aece48ced60ce5e64b63fca359962693f801722bf2da4fdf5c0d75dc95f72d90",
+ "edits": [
+  [
+   722822,
+   722879,
+   "千千 will download, verify, install, and open the si"
+  ],
+  [
+   730672,
+   730779,
+   "千千 将自动下载、校验、安装并打开已签名的 Qwen Live Host。之后 macOS 会要求授"
+  ],
+  [
+   740951,
+   741048,
+   "千千 скачает, проверит, установит и откроет подписан"
+  ],
+  [
+   751407,
+   751492,
+   "千千 بتنزيل تطبيق Qwen Live Host الموقّع والتحقق منه"
+  ],
+  [
+   770702,
+   770759,
+   "千千 agents for this workspace.\",\"collab.runtime.rep"
+  ],
+  [
+   772105,
+   772162,
+   "千千 not installed there? This works too:\",\"collab.r"
+  ],
+  [
+   773096,
+   773153,
+   "千千 address\",\"collab.runtime.remoteToken\":\"Its acce"
+  ],
+  [
+   777094,
+   777151,
+   "千千.\",\"collab.runtime.remoteNote\":\"Another computer"
+  ],
+  [
+   779575,
+   779632,
+   "千千: paste the join link and token shown there unde"
+  ],
+  [
+   783748,
+   783811,
+   "千千 Agent。\",\"collab.runtime.replaceTitle\":e=>`替换 ${"
+  ],
+  [
+   785086,
+   785161,
+   "千千？用这条也行：\",\"collab.runtime.copy\":\"复制\",\"collab.runt"
+  ],
+  [
+   786038,
+   786111,
+   "千千 地址\",\"collab.runtime.remoteToken\":\"它的访问令牌\",\"coll"
+  ],
+  [
+   789998,
+   790087,
+   "千千 在这个工作区里运行。\",\"collab.runtime.remoteNote\":\"加入了这个工"
+  ],
+  [
+   792553,
+   792654,
+   "千千 的 Runtime：粘贴对方在「Runtime › 添加 Runtime」里给出的加入链接和令"
+  ],
+  [
+   797737,
+   797815,
+   "千千 для этой рабочей области.\",\"collab.runtime.repl"
+  ],
+  [
+   799978,
+   800062,
+   "千千 там не установлен? Подойдёт и это:\",\"collab.run"
+  ],
+  [
+   801395,
+   801466,
+   "千千\",\"collab.runtime.remoteToken\":\"Его токен доступ"
+  ],
+  [
+   807623,
+   807695,
+   "千千.\",\"collab.runtime.remoteNote\":\"Другой компьютер"
+  ],
+  [
+   811153,
+   811250,
+   "千千: вставьте ссылку присоединения и токен, показан"
+  ],
+  [
+   816741,
+   816812,
+   "千千 لمساحة العمل هذه.\",\"collab.runtime.replaceTitle"
+  ],
+  [
+   818648,
+   818730,
+   "千千 غير مثبّت هناك؟ يعمل هذا أيضاً:\",\"collab.runtim"
+  ],
+  [
+   819938,
+   820008,
+   "千千 الخاص به\",\"collab.runtime.remoteToken\":\"رمز الو"
+  ],
+  [
+   825449,
+   825519,
+   "千千.\",\"collab.runtime.remoteNote\":\"حاسوب آخر انضم إ"
+  ],
+  [
+   828633,
+   828729,
+   "千千 آخر: الصق رابط الانضمام والرمز المعروضين هناك ت"
+  ],
+  [
+   834757,
+   834814,
+   "千千 session from a phone on the same trusted networ"
+  ],
+  [
+   842293,
+   842362,
+   "千千 会话。\",\"settings.localControl.on\":\"已开启\",\"settings"
+  ],
+  [
+   846944,
+   847027,
+   "千千 创建 commit 时，添加 Co-authored-by trailer，并写入逐文件 AI"
+  ],
+  [
+   847228,
+   847303,
+   "千千 归因行。\",\"settings.label.general.language\":\"语言：界面\""
+  ],
+  [
+   848716,
+   848859,
+   "千千 正在流式生成模型回复或执行工具时防止系统睡眠。空闲输入状态和权限确认状态不会阻止睡眠。\",\"s"
+  ],
+  [
+   858686,
+   858759,
+   "千千 会话名称和状态。\",\"settings.label.ui.showResponseTokens"
+  ],
+  [
+   888120,
+   888206,
+   "千千 с телефона в той же доверенной сети.\",\"settings"
+  ],
+  [
+   896244,
+   896328,
+   "千千 добавлять трейлер Co-authored-by и пофайловую g"
+  ],
+  [
+   896633,
+   896698,
+   "千千.\",\"settings.label.general.language\":\"Язык: инте"
+  ],
+  [
+   897222,
+   897320,
+   "千千 стримит ответ модели или выполняет инструменты."
+  ],
+  [
+   912088,
+   912168,
+   "千千 в заголовке окна терминала.\",\"settings.label.ui"
+  ],
+  [
+   954542,
+   954628,
+   "千千 هذه من هاتف على نفس الشبكة الموثوقة.\",\"settings"
+  ],
+  [
+   960417,
+   960624,
+   "千千.\",\"settings.label.general.gitCoAuthor.pr\":\"الإسناد: طلبات السحب\",\"settings.description.general.gitCoAuthor.pr\":\"إضافة سطر نسبة 千千 إلى وصف طلب السحب"
+  ],
+  [
+   961749,
+   961813,
+   "千千.\",\"settings.label.review.attribution\":\"الإسناد:"
+  ],
+  [
+   966156,
+   966213,
+   "千千.\",\"settings.label.ui.enableFollowupSuggestions\""
+  ],
+  [
+   967855,
+   967938,
+   "千千 وحالتها في عنوان نافذة الطرفية.\",\"settings.labe"
+  ],
+  [
+   1177788,
+   1177914,
+   "?v=side-chat\");return{ZH:e}},[]).then(({ZH:e})=>e)],[\"zh-TW\",()=>Et(async()=>{const{ZH_TW:e}=await import(\"./i18n-zh-tw-CXKzuXLM.js?v=side-chat\");retu"
+  ],
+  [
+   1180000,
+   1180057,
+   "千千.\",\"subscription.browserFallback\":\"If the browse"
+  ],
+  [
+   1180690,
+   1180747,
+   "千千.\",\"subscription.accountLabel\":\"Account\",\"subscr"
+  ],
+  [
+   1181999,
+   1182056,
+   "千千 is ready.${e?.model?`  \nModel: ${e.model}. Run "
+  ],
+  [
+   1182832,
+   1183053,
+   "千千 is ready.`,\"subscription.purchase-required\":e=>`You're signed in with a ${e?.plan??\"\"} account, which doesn't include 千千. Choose Plus or Pro in your browser; 千千 continues automatically after you su"
+  ],
+  [
+   1218814,
+   1218928,
+   "千千\",\"agent.create.method.qwen.recommended\":\"Generate with 千千 (Recommended)\",\"agent.create.method.qwe"
+  ],
+  [
+   1279086,
+   1279143,
+   "千千, save a completed run from the terminal, or add"
+  ],
+  [
+   1298036,
+   1298053,
+   "needsConversation\":\"Available after the first message in the main chat.\",\"sideTask.description\":\"Vie"
+  ],
+  [
+   1327322,
+   1327379,
+   "千千 understands your codebase, makes edits with you"
+  ],
+  [
+   1338254,
+   1338311,
+   "千千 hooks\",\"local.importConfig\":\"Import MCP servers"
+  ],
+  [
+   1338982,
+   1339039,
+   "千千 extensions\",\"skilldesc.goalDraft\":\"Turn a fuzzy"
+  ],
+  [
+   1339204,
+   1339261,
+   "千千\",\"skilldesc.review\":\"Review changed code for bu"
+  ],
+  [
+   1339403,
+   1339460,
+   "千千 sessions\",\"skilldesc.agentReproduceAlign\":\"Alig"
+  ],
+  [
+   1340103,
+   1340160,
+   "千千 CLI\",\"skilldesc.featDev\":\"End-to-end workflow f"
+  ],
+  [
+   1340366,
+   1340423,
+   "千千 as a code-understanding agent\",\"skilldesc.struc"
+  ],
+  [
+   1340668,
+   1340725,
+   "千千 issues and PRs\",\"local.approvalMode\":\"Change ap"
+  ],
+  [
+   1415785,
+   1415842,
+   "千千 to the places where your team already works.\",\""
+  ],
+  [
+   1418418,
+   1418532,
+   "千千 starts\",\"channels.startsWithServe.description\":\"Automatically bring this Channel online after 千千 "
+  ],
+  [
+   1418651,
+   1418708,
+   "千千 to a version that supports Channel management.\""
+  ],
+  [
+   1418810,
+   1418867,
+   "千千 with a bearer token to control channels.\",\"chan"
+  ],
+  [
+   1424202,
+   1424259,
+   "千千 daemon host or container. Public endpoints stil"
+  ],
+  [
+   1892250,
+   1892309,
+   "千千\",connecting:\"Connecting…\",starting:\"Daemon is s"
+  ],
+  [
+   1894104,
+   1894189,
+   "千千\",connecting:\"正在連線…\",starting:\"守護程序正在啟動…\",unreac"
+  ],
+  [
+   1895902,
+   1895987,
+   "千千\",connecting:\"正在连接…\",starting:\"守护进程正在启动…\",unreac"
+  ],
+  [
+   1897784,
+   1897863,
+   "千千\",connecting:\"Подключение…\",starting:\"Демон запу"
+  ],
+  [
+   1901106,
+   1901184,
+   "千千\",connecting:\"جارٍ الاتصال…\",starting:\"الخادم ال"
+  ],
+  [
+   1909253,
+   1909310,
+   "千千\",mXe={},fbe=d.createContext(mXe),gXe=fbe.Provid"
+  ],
+  [
+   4012784,
+   4012825,
+   "reserveModelSubmenuSpace=S7(\"(min-width: 800px)\")&&!I&&!!g,[k,R]=d.useState(\"\"),[E,C]=d.useState(!1)"
+  ],
+  [
+   4016877,
+   4016941,
+   "sticky:reserveModelSubmenuSpace?\"always\":\"partial\",collisionPadding:reserveModelSubmenuSpace&&(!P||P.clientWidth>=800)?{top:8,bottom:8,left:8,right:431}:8,collisionBoundary:P??void 0,\"data-web-shell-t"
+  ],
+  [
+   4018789,
+   4018816,
+   "style:{width:\"min(400px, var(--radix-popover-content-available-width))\"},\"data-web-shell-toolbar-pop"
+  ],
+  [
+   4140443,
+   4140722,
+   "){const{t,language}=et(),name=hbe(),chinese=language===\"zh-CN\"||language===\"zh-TW\";\nconst brand=i.jsx(\"span\",{className:oq.title,children:name});\nreturn i.jsxs(\"div\",{className:oq.header,\"data-welcome-header\":\"\",\"data-qianqian-greeting\":chinese?\"\":void 0,children:[\ni.jsxs(\"h1\",{className:oq.titleRow,children:chinese?[brand,i.jsx(\"span\",{children:\"在此\"})]:[i.jsx(\"span\",{children:t(\"welcome.titlePrefix\")}),brand]}),\ni.jsx(\"div\",{className:oq.subtitl"
+  ],
+  [
+   4384481,
+   4384538,
+   "千千 conversation</title><style>body{font:16px/1.6 s"
+  ],
+  [
+   4805345,
+   4805402,
+   "千千 to search all history.\",\"chat.searchResultPosit"
+  ],
+  [
+   4806283,
+   4806358,
+   "千千 後可搜尋完整歷史。\",\"chat.searchResultPosition\":e=>`${e?"
+  ],
+  [
+   4807198,
+   4807273,
+   "千千 后可搜索完整历史。\",\"chat.searchResultPosition\":e=>`${e?"
+  ],
+  [
+   4808294,
+   4808375,
+   "千千, чтобы искать по всей истории.\",\"chat.searchRes"
+  ],
+  [
+   4809707,
+   4809782,
+   "千千 للبحث في السجل الكامل.\",\"chat.searchResultPosit"
+  ],
+  [
+   5231464,
+   5231521,
+   "千千\",children:[i.jsx(\"div\",{className:Ko.cells,styl"
+  ],
+  [
+   5297425,
+   5297482,
+   "千千\"}function zq(e){const t=Ppt.filter(n=>e.program"
+  ],
+  [
+   6050354,
+   6050362,
+   "AvailabilityNote:qianqianSideNote,sideTasks:L=[],a"
+  ],
+  [
+   6066826,
+   6066930,
+   "(A||qianqianSideNote)&&$&&(qianqianSideNote||L.length===0&&N.length===0?i.jsxs(\"button\",{type:\"button\",className:Nt.emptyAction,\"data-testid\":\"right-panel-side-chat\",disabled:F||z||!!qianqianSideNote,"
+  ],
+  [
+   6067195,
+   6067227,
+   "qianqianSideNote||xe(\"sideTask.description\")}),i.j"
+  ],
+  [
+   6067449,
+   6067461,
+   "data-testid\":\"right-panel-side-chat\",\"aria-expande"
+  ],
+  [
+   6395978,
+   6396077,
+   ",i.jsxs(\"div\",{className:Ma.toolbar,children:[g.le"
+  ],
+  [
+   6396842,
+   6396843,
+   "]}),i.jsxs(\"div\",{className:Ma.pageBody,children:["
+  ],
+  [
+   6398117,
+   6398164,
+   "sidebar.channels\")===\"频道\"?\"选择一个平台，连接后即可在工作区收发消息。\":o(\"channels.empty.description\")})]})}):null,qe.len"
+  ],
+  [
+   6401649,
+   6401660,
+   "(()=>{\n  const cn=o(\"sidebar.channels\")===\"频道\";\n  const names={weixin:\"微信\",email:\"电子邮件\",dws:\"钉钉工作台\",\"wecom-callback\":\"企业微信回调\"};\n  const label=item=>cn&&Object.hasOwn(names,item.type)?names[item.type]:R(item);\n  const groups=[\n    [cn?\"即时通讯\":\"Messaging\",[\"weixin\",\"qq\",\"dingtalk\",\"feishu\"]],\n    [cn?\"企业协作\":\"Workplace\",[\"wecom\",\"wecom-callback\",\"dws\"]],\n    [cn?\"开发与通知\":\"Development & notifications\",[\"github\",\"gitlab\",\"generic-webhook\",\"email\"]]\n  ];\n  const remaining=ve.filter(item=>!groups.some(([,keys])=>keys.includes(item.type)));\n  if(remaining.length)groups.push([cn?\"其他平台\":\"Other platforms\",remaining.map(item=>item.type)]);\n  return groups.map(([name,keys])=>{\n    const items=keys.flatMap(key=>ve.filter(item=>item.type===key));\n    if(!items.length)return null;\n    return i.jsxs(\"section\",{className:\"qq-platform-set\",children:[\n       i.jsx(\"h3\",{children:name}),\n       i.jsx(\"div\",{className:\"qq-platform-rows\",children:items.map(ke=>"
+  ],
+  [
+   6401838,
+   6401884,
+   "label(ke)}),onClick:()=>{ke.methods.length>1?k(ke."
+  ],
+  [
+   6402170,
+   6402216,
+   "label(ke)}),i.jsx(\"span\",{className:Ma.platformHin"
+  ],
+  [
+   6402359,
+   6402383,
+   "\n    ]},name)\n  })\n})()\n})]}):null]}),i.jsx(Kc,{op"
+  ],
+  [
+   6622563,
+   6622571,
+   "\nconst QQStar24 = ((React) => {\n  const url = \"/companion/favorites\";\n  let state = { items: [], ready: false, error: \"\", revision: 0 }, chain = Promise.resolve(), init = false;\n  const listeners = /* @__PURE__ */ new Set(), hashes = /* @__PURE__ */ new Map();\n  const digest = (value) => {\n    if (!hashes.has(value)) {\n      if (hashes.size > 4096) hashes.clear();\n      hashes.set(value, crypto.subtle.digest(\"SHA-256\", new TextEncoder().encode(value)).then((bytes) => Array.from(new Uint8Array(bytes), (b) => b.toString(16).padStart(2, \"0\")).join(\"\")));\n    }\n    return hashes.get(value);\n  };\n  const scopeOf = (cwd) => digest(JSON.stringify([\"workspace\", cwd]));\n  const idOf = (cwd, id) => digest(JSON.stringify([\"chat\", cwd, id]));\n  function publish(patch) {\n    state = { ...state, ...patch };\n    for (const fn of listeners) fn();\n  }\n  function request(action) {\n    chain = chain.then(async () => {\n      const ac = new AbortController(), timer = setTimeout(() => ac.abort(), 5500);\n      try {\n        const resp = await fetch(url, { signal: ac.signal, ...action ? { method: \"POST\", headers: { \"Content-Type\": \"application/json\" }, body: JSON.stringify(action) } : {} });\n        if (!resp.ok) throw Error(\"offline\");\n        const data = await resp.json();\n        if (!data.ok || !Array.isArray(data.items)) throw Error(\"invalid\");\n        publish({ ready: true, items: data.items, error: \"\", revision: state.revision + 1 });\n      } catch {\n        publish({ error: action ? \"\\u6536\\u85CF\\u672A\\u4FDD\\u5B58\\uFF0C\\u8BF7\\u91CD\\u8BD5\" : \"\\u6536\\u85CF\\u670D\\u52A1\\u672A\\u8FDE\\u63A5\" });\n      } finally {\n        clearTimeout(timer);\n      }\n    });\n    return chain;\n  }\n  const subscribe = (fn) => {\n    listeners.add(fn);\n    if (!init) {\n      init = true;\n      request();\n      window.addEventListener(\"focus\", () => request());\n    }\n    return () => listeners.delete(fn);\n  };\n  const snapshot = () => state;\n  const useList = () => React.useSyncExternalStore(subscribe, snapshot);\n  function Star({ size = 16, filled = false }) {\n    return /* @__PURE__ */ React.createElement(\"svg\", { width: size, height: size, viewBox: \"0 0 24 24\", fill: filled ? \"currentColor\" : \"none\", stroke: \"currentColor\", strokeWidth: \"1.6\", strokeLinejoin: \"round\", \"aria-hidden\": \"true\" }, /* @__PURE__ */ React.createElement(\"path\", { d: \"m12 2.4 3 6.15 6.8.97-4.9 4.8 1.15 6.75L12 17.9l-6.05 3.17 1.15-6.75-4.9-4.8L9 8.55Z\" }));\n  }\n  function Toggle({ cwd, id, label, disabled }) {\n    const store = useList();\n    const [row, setRow] = React.useState();\n    const [saving, busy] = React.useState(false);\n    React.useEffect(() => {\n      let live = true;\n      (async () => {\n        const scope = await scopeOf(cwd), key = await idOf(cwd, id);\n        if (live) setRow({ scope, key, cwd, id });\n      })().catch(() => publish({ error: \"\\u65E0\\u6CD5\\u8BFB\\u53D6\\u6536\\u85CF\\u6807\\u8BC6\" }));\n      return () => {\n        live = false;\n      };\n    }, [cwd, id]);\n    const valid = row && row.cwd === cwd && row.id === id;\n    const selected = !!valid && store.items.some((item) => item.key === row.key);\n    const lastLabel = React.useRef(label);\n    React.useEffect(() => {\n      if (selected && lastLabel.current !== label) publish({ revision: state.revision + 1 });\n      lastLabel.current = label;\n    }, [selected, label]);\n    const text = selected ? \"\\u53D6\\u6D88\\u6536\\u85CF\" : \"\\u6536\\u85CF\\u5BF9\\u8BDD\";\n    return /* @__PURE__ */ React.createElement(\n      \"button\",\n      {\n        className: \"qq-star-toggle\",\n        type: \"button\",\n        title: text,\n        \"aria-label\": text,\n        \"aria-pressed\": selected,\n        disabled: disabled || saving || !valid,\n        onPointerDown: (e) => e.stopPropagation(),\n        onDoubleClick: (e) => e.stopPropagation(),\n        onKeyDown: (e) => e.stopPropagation(),\n        onClick: async (e) => {\n          e.stopPropagation();\n          busy(true);\n          if (!state.ready) await request();\n          if (state.ready) await request({ scope: row.scope, key: row.key, starred: !selected });\n          busy(false);\n        }\n      },\n      /* @__PURE__ */ React.createElement(Star, { filled: selected })\n    );\n  }\n  async function load(client, cwd, items, cancelled) {\n    const scope = await scopeOf(cwd);\n    const keys = new Set(items.filter((it) => it.scope === scope).map((it) => it.key));\n    const result = [];\n    let cursor;\n    const visited = /* @__PURE__ */ new Set();\n    while (keys.size && !cancelled() && !visited.has(cursor)) {\n      visited.add(cursor);\n      const options = { pageSize: 100, archiveState: \"active\", cursor };\n      const page = await (cwd === null ? client.listStandaloneSessionsPage(options) : client.listWorkspaceSessionsPage(cwd, options));\n      const pageKeys = await Promise.all(page.sessions.map((s) => idOf(cwd, s.sessionId)));\n      page.sessions.forEach((s, j) => {\n        const key = pageKeys[j];\n        if (keys.delete(key) && !s.isArchived) result.push({ scope, key, cwd, id: s.sessionId, label: s.displayName?.trim() || \"\\u672A\\u547D\\u540D\\u5BF9\\u8BDD\", artifactCount: s.artifactCount });\n      });\n      if (!page.nextCursor) break;\n      cursor = page.nextCursor;\n    }\n    return result;\n  }\n  function Shelf({ client, workspaces, primary, standalone, revision, current, currentCwd, isCurrent, open }) {\n    const store = useList();\n    const [expanded, setExpanded] = React.useState(false);\n    const card = React.useRef(null);\n    const [rows, setRows] = React.useState([]);\n    const [error, setError] = React.useState(false);\n    const ref = React.useRef(null);\n    const permitted = new Set(workspaces.filter((w) => w.trusted).map((w) => w.cwd));\n    if (primary && !workspaces.some((w) => w.cwd === primary && !w.trusted)) permitted.add(primary);\n    if (standalone) permitted.add(null);\n    const allowed = JSON.stringify([...permitted]);\n    React.useEffect(() => {\n      let stopped = false;\n      if (!store.items.length) {\n        setRows([]);\n        setError(false);\n        return;\n      }\n      const timer = setTimeout(async () => {\n        const data = await Promise.allSettled(JSON.parse(allowed).map((cwd) => load(client, cwd, store.items, () => stopped)));\n        if (stopped) return;\n        const matched = new Map(data.flatMap((r) => r.status === \"fulfilled\" ? r.value : []).map((s) => [s.key, s]));\n        setRows(store.items.map((f) => matched.get(f.key)).filter(Boolean));\n        setError(data.some((r) => r.status === \"rejected\"));\n      }, 90);\n      return () => {\n        stopped = true;\n        clearTimeout(timer);\n      };\n    }, [allowed, client, revision, store.revision]);\n    const visible = rows.filter((r) => permitted.has(r.cwd) && store.items.some((it) => it.key === r.key));\n    const filled = visible.length > 0;\n    const problem = store.error || (error ? \"\\u6536\\u85CF\\u8BFB\\u53D6\\u5931\\u8D25\" : \"\");\n    React.useEffect(() => {\n      if (!expanded) return;\n      function outside(e) {\n        if (!ref.current?.contains(e.target)) setExpanded(false);\n      }\n      function escape(e) {\n        if (e.key !== \"Escape\") return;\n        e.stopPropagation();\n        setExpanded(false);\n        card.current?.focus();\n      }\n      document.addEventListener(\"pointerdown\", outside, true);\n      document.addEventListener(\"keydown\", escape, true);\n      return () => {\n        document.removeEventListener(\"pointerdown\", outside, true);\n        document.removeEventListener(\"keydown\", escape, true);\n      };\n    }, [expanded]);\n    return /* @__PURE__ */ React.createElement(\"section\", { \"aria-label\": \"\\u6536\\u85CF\\u5BF9\\u8BDD\", className: \"qq-collection\", ref, \"data-open\": expanded }, /* @__PURE__ */ React.createElement(\"button\", { ref: card, type: \"button\", className: \"qq-book\", \"aria-label\": expanded ? \"\\u6536\\u8D77\\u6536\\u85CF\" : \"\\u67E5\\u770B\\u6536\\u85CF\\u5BF9\\u8BDD\", \"aria-expanded\": expanded, onClick: () => setExpanded(!expanded) }), expanded && /* @__PURE__ */ React.createElement(\"div\", { className: \"qq-book-sheet\" }, /* @__PURE__ */ React.createElement(\"div\", { className: \"qq-book-heading\" }, \"\\u6536\\u85CF\\u5BF9\\u8BDD\", /* @__PURE__ */ React.createElement(\"button\", { className: \"qq-book-close\", type: \"button\", \"aria-label\": \"\\u5173\\u95ED\", onClick: () => {\n      setExpanded(false);\n      card.current?.focus();\n    } }, /* @__PURE__ */ React.createElement(\"svg\", { width: \"14\", height: \"14\", viewBox: \"0 0 16 16\", fill: \"none\", stroke: \"currentColor\", strokeWidth: \"1.4\", \"aria-hidden\": \"true\" }, /* @__PURE__ */ React.createElement(\"path\", { d: \"m4 4 8 8m0-8-8 8\" })))), problem && /* @__PURE__ */ React.createElement(\"button\", { className: \"qq-star-retry\", type: \"button\", role: \"status\", onClick: () => request() }, problem, \" \\xB7 \\u91CD\\u8BD5\"), !filled && !problem && /* @__PURE__ */ React.createElement(\"div\", { className: \"qq-star-hint\" }, \"\\u70B9\\u4EAE\\u5BF9\\u8BDD\\u65C1\\u7684\\u661F\\u6807\"), filled && /* @__PURE__ */ React.createElement(\"div\", { className: \"qq-book-list\" }, visible.map((r) => {\n      const active = r.cwd === null ? currentCwd === null && current === r.id : isCurrent({ sessionId: r.id, workspaceCwd: r.cwd });\n      return /* @__PURE__ */ React.createElement(\"div\", { key: r.key, className: \"qq-book-row\" }, /* @__PURE__ */ React.createElement(\"button\", { className: \"qq-book-open\", type: \"button\", title: r.label + \" \\xB7 \" + (r.cwd || \"\\u72EC\\u7ACB\\u4F1A\\u8BDD\"), \"aria-current\": active ? \"page\" : void 0, onClick: () => {\n        setExpanded(false);\n        open(r);\n      } }, r.label), /* @__PURE__ */ React.createElement(\"button\", { type: \"button\", className: \"qq-book-remove\", title: \"\\u53D6\\u6D88\\u6536\\u85CF\", \"aria-label\": \"\\u53D6\\u6D88\\u6536\\u85CF \" + r.label, onClick: () => request({ key: r.key, scope: r.scope, starred: false }) }, /* @__PURE__ */ React.createElement(Star, { size: 14, filled: true })));\n    }))));\n  }\n  return { Toggle, Shelf };\n})(d);\n\nfunction"
+  ],
+  [
+   6695544,
+   6695549,
+   "!Dr&&!ot&&!Br&&!Po&&G.sourceType!==\"qwen-live\"&&i.jsx(QQStar24.Toggle,{id:G.sessionId,cwd:Ut||cs?.isStandalone?null:Jl(G),label:Qo,disabled:Ur}),i.jsx"
+  ],
+  [
+   6750469,
+   6750507,
+   "We&&!Po&&!Dr&&!wo&&!ne&&i.jsx(QQStar24.Shelf,{client:nt.client,workspaces:Dh,primary:Ns,standalone:QR,revision:Aa+\":\"+z+\":\"+Yl,current:ut.sessionId,currentCwd:ut.sessionContext?.kind===\"standalone\"?null:ut.sessionContext?.workspaceCwd??Ns,isCurrent:Yd,open:(q)=>{if(q.cwd!==null)MS(q.id,q.cwd,q.artifactCount);else if(ut.sessionContext?.kind===\"standalone\"&&ut.sessionId===q.id&&!ut.error)B?.();else if(te)Promise.resolve(te(q.id,q.label)).catch(ex=>ee(ex,Ne(\"sidebar.switchFailed\")));else cn?.(q.id,q.label)}}),Po&&i.jsxs(\"div\",{className:lt.selecti"
+  ],
+  [
+   6780891,
+   6780930,
+   ",\"sideTask\"],ave=\"draft\\0\",$Fe=e=>`trajectory:${e}"
+  ],
+  [
+   7062374,
+   7062391,
+   "\n// The daemon can branch a side chat only from a recorded parent conversation.\nqianqianSideNote=Zs&&!!ak&&oe.capabilities?.features.includes(E5t)===true&&(!oe.sessionId||Oh.length===0)\n  ? Re(\"sideTask.needsConversation\") : void 0,\nq2e={onSelectTurn"
+  ],
+  [
+   7063374,
+   7063413,
+   "&&!qianqianSideNote,sideTaskAvailabilityNote:qianqianSideNote,sideTasks:pz,archivedSideTasks:rM,side"
+  ],
+  [
+   7127343,
+   7127406,
+   " e||pXe}const uWs=yCe(void 0);function fWs(e){try{"
+  ],
+  [
+   7129561,
+   7129583,
+   ",document.dispatchEvent(new CustomEvent(\"qwen-chan-theme-changed\",{detail:x}))},[]),v=d.useCallback("
+  ],
+  [
+   7129701,
+   7129711,
+   "d.useEffect(()=>{const changeTheme=({detail:theme})=>{if(theme===\"dark\"||theme===\"light\")g(theme)};document.addEventListener(\"qwen-chan-theme-select\",changeTheme);document.documentElement.setAttribute(\"data-qwen-chan-theme-ready\",\"\");return()=>{document.removeEventListener(\"qwen-chan-theme-select\",changeTheme);document.documentElement.removeAttribute(\"data-qwen-chan-theme-ready\")}},[g]);return i.j"
+  ]
+ ]
+}

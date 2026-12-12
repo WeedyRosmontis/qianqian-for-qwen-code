@@ -1,0 +1,113 @@
+{
+ "source": "i18n-zh-cn-CwScUGKG.js",
+ "target": "qq-zh-gallery25.js",
+ "sha256": "190f068241f74dc23c5be5865c31ba1f478f7e7cbcd79d4247d885fecdd46feb",
+ "result": "e9c9e3a27e72974ae18c00e4a66f5e6e9202cefa01b867293dc4474f828769e5",
+ "edits": [
+  [
+   3577,
+   3662,
+   "千千。\",\"subscription.browserFallback\":\"如果浏览器未打开，请访问："
+  ],
+  [
+   4239,
+   4302,
+   "千千。\",\"subscription.accountLabel\":\"账号\",\"subscriptio"
+  ],
+  [
+   5484,
+   5563,
+   "千千${e?.model?`  \n模型：${e.model}，输入 /upgrade 升级套餐，/u"
+  ],
+  [
+   6288,
+   6541,
+   "千千`,\"subscription.purchase-required\":e=>`你已使用 ${e?.plan??\"\"} 账号登录，该账号不包含 千千。请在浏览器中选择 Plus 或 Pro；订阅后 千千 将自动继续。`,\"remoteAccess.title\":\"允许远程连接\",\"remoteAc"
+  ],
+  [
+   44303,
+   44441,
+   "千千 生成\",\"agent.create.method.qwen.recommended\":\"使用 千千 生成（推荐）\",\"agent.create.method.qwen.desc\":\"LLM 生成"
+  ],
+  [
+   102658,
+   102765,
+   "千千 创建、在终端中保存一次已完成的运行，或在 .qwen/workflows 下添加 .js 文件"
+  ],
+  [
+   121272,
+   121564,
+   "聊天\",\"sideTask.needsConversation\":\"在主聊天发一条消息后可用\",\"sideTask.description\":\"查看或新增侧边聊天\",\"sideTask.new\":\"新增\",\"sideTask.create\":\"新建侧边聊天\",\"sideTask.archiveCompleted\":\"归档已完成任务\",\"sideTask.archiveUnavailable\":\"只能归档已完成的侧边聊天。\",\"webPreview.title\":\"网页预览\",\"webPrevie"
+  ],
+  [
+   127044,
+   127364,
+   "聊天…\",\"sideTask.createFailed\":\"创建侧边聊天失败\",\"sideTask.commandsLoadingTimedOut\":\"命令信息尚未就绪。侧任务提示词已保留，将在信息加载后重新检查。\",\"sideTask.promptFailed\":\"发送侧边聊天问题失败\",\"sideTask.renameFailed\":\"侧边聊天命名失败\",\"turnOutputs.previe"
+  ],
+  [
+   128122,
+   128176,
+   "频道设置\",\"sidebar.liveSettings\":\"实时语音\",\"sidebar.liveS"
+  ],
+  [
+   149434,
+   149545,
+   "千千 可以理解代码库，在你的许可下修改文件，并直接执行命令。\",\"help.section.shor"
+  ],
+  [
+   159983,
+   160060,
+   "千千 钩子\",\"local.importConfig\":\"从 Claude 配置导入 MCP 服务器"
+  ],
+  [
+   160641,
+   161078,
+   "千千 扩展\",\"skilldesc.goalDraft\":\"将模糊意图改写为可验证的 /goal 目标\",\"skilldesc.loop\":\"按计划或自定节奏循环运行提示词\",\"skilldesc.qcHelper\":\"解答 千千 使用相关问题\",\"skilldesc.review\":\"审查代码变更的正确性、安全、质量与性能\",\"skilldesc.simplify\":\"清理近期代码变更（复用与精简）\",\"skilldesc.stuck\":\"诊断卡死或缓慢的 千千 会话\",\"skilldesc."
+  ],
+  [
+   161724,
+   161821,
+   "千千 CLI 的端到端测试\",\"skilldesc.featDev\":\"实现非平凡功能的端到端工作流"
+  ],
+  [
+   161991,
+   162072,
+   "千千 用作代码理解智能体\",\"skilldesc.structuredDebugging\":\"假设驱"
+  ],
+  [
+   162281,
+   162354,
+   "千千 的 issue 与 PR\",\"local.approvalMode\":\"切换审批模式\",\"lo"
+  ],
+  [
+   169217,
+   169294,
+   "还没有安装扩展\",\"extensions.manage.emptyAgents\":\"此扩展没有智能体"
+  ],
+  [
+   169472,
+   169552,
+   "点击右上角的「添加」，为工作区安装命令、技能、智能体或 MCP 服务器。\",\"extensions."
+  ],
+  [
+   235801,
+   235890,
+   "千千 在团队日常使用的平台中收发消息。\",\"channels.summary\":e=>`${e?.w"
+  ],
+  [
+   238362,
+   239037,
+   "千千 启动时自动连接\",\"channels.startsWithServe.description\":\"千千 启动后自动让该频道上线。\",\"channels.unsupported.title\":\"当前版本不支持频道管理\",\"channels.unsupported.description\":\"请升级 千千 到支持频道管理的版本。\",\"channels.readOnly.title\":\"频道管理为只读模式\",\"channels.readOnly.description\":\"请使用 bearer token 重启 千千，以控制频道。\",\"channels.loadError.title\":\"无法加载频道\",\"channels.empty.title\":\"还没有连接频道\",\"channels.empty.description\":\"从下方选择平台，连接后就能在当前工作区收发消息。\",\"chan"
+  ],
+  [
+   243880,
+   243973,
+   "千千 daemon 所在的主机或容器。公网端点仍需使用 HTTPS。\",\"channels.edit"
+  ],
+  [
+   272813,
+   272881,
+   "来啦？坐吧，我听着呢。\",\"welcome.taskSuggestions\":\"任务建议\",\"wel"
+  ]
+ ]
+}

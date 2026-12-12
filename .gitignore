@@ -1,0 +1,12 @@
+node_modules/
+local-art/
+.env*
+*.env
+*.log
+*.glb
+.DS_Store
+*.key
+*.pem
+.qwen/
+.qianqian/
+dist/

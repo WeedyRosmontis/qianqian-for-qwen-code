@@ -1,0 +1,1 @@
+{"name":"qianqian-for-qwen-code","version":"0.1.0","private":true,"description":"千千 · Qwen Code community theme","license":"Apache-2.0","engines":{"node":">=22"},"scripts":{"start":"node start.mjs","test":"node test.mjs","desktop":"node desktop/node_modules/electron/cli.js desktop"},"dependencies":{"@qwen-code/qwen-code":"0.29.6"}}

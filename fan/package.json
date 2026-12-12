@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "export": "node export.mjs ../theme/qq-brocade.png",
+    "test": "node validate.mjs Moonflower.glb"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "pngjs": "5.0.0"
+  }
+}
