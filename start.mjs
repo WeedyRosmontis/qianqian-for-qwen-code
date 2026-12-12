@@ -13,7 +13,8 @@ import speech from './src/bridge.cjs';
 
 const host='127.0.0.1',port=Number(process.env.QIANQIAN_PORT||4189);
 const publicHost=host+':'+port,origin='http://'+publicHost;
-const workspace=path.resolve(process.argv[2]||path.join(os.homedir(),'qianqian-workspace'));
+const openWeb=process.argv[2]==='--open';
+const workspace=path.resolve(process.argv[openWeb?3:2]||path.join(os.homedir(),'qianqian-workspace'));
 fs.mkdirSync(workspace,{recursive:true});
 const assets=build();
 const mime={'.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.js':'text/javascript','.bin':'application/octet-stream'};
@@ -96,5 +97,6 @@ await launch(manager.status().current);
 server.listen(port,host,()=>{
  console.log('千千已启动  '+origin+'  ·  Ctrl+C 退出');
  process.send?.({ready:origin});
+ if(openWeb){const win=process.platform==='win32';const browser=spawn(win?'rundll32.exe':'xdg-open',win?['url.dll,FileProtocolHandler',origin]:[origin],{stdio:'ignore',detached:true});browser.on('error',()=>console.log(origin));browser.unref()}
  manager.daily();
 });

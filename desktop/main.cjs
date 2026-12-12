@@ -8,8 +8,8 @@ if(!app.requestSingleInstanceLock())app.quit();
 else {
  app.on('second-instance',()=>{win?.restore();win?.focus()});
  app.whenReady().then(()=>{
-  service=spawn(process.execPath,[path.resolve(__dirname,'../start.mjs'),...process.argv.slice(2)],{
-   env:{...process.env,ELECTRON_RUN_AS_NODE:'1',QIANQIAN_PORT:'4190'},stdio:['ignore','inherit','inherit','ipc'],windowsHide:true
+  service=spawn(process.env.npm_node_execpath||'node',[path.resolve(__dirname,'../start.mjs'),...process.argv.slice(2)],{
+   env:{...process.env,QIANQIAN_PORT:'4190'},stdio:['ignore','inherit','inherit','ipc'],windowsHide:true
   });
   service.once('exit',()=>{
    if(!closing)dialog.showErrorBox('千千','本地服务已退出。请确认 4190 端口可用，且依赖完整。');

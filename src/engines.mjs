@@ -13,14 +13,23 @@ const download=(url,out)=>run(curl,['-q','-fsSL','--proto','=https','--proto-red
 const repo='QwenLM/qwen-code';
 const rank=v=>v?Number(v.split('.')[2].split('-')[0])*1e6+(v.includes('-')?Number(v.split('.').at(-1)):999999):-1;
 const npm=process.env.npm_execpath || path.resolve(path.dirname(process.execPath),win?'node_modules/npm/bin/npm-cli.js':'../lib/node_modules/npm/bin/npm-cli.js');
-async function candidate(id){
+async function candidate(id,installed){
  if(id==='029'){
   const versions=JSON.parse(await run(process.execPath,[npm,'view','@qwen-code/qwen-code','versions','--json','--registry=https://registry.npmjs.org/']));
   return {version:versions.filter(v=>patterns[id].test(v)).sort((a,b)=>rank(b)-rank(a))[0]};
  }
  if(!['win32','linux'].includes(process.platform)||process.arch!=='x64')throw Error('unsupported');
  const name=win?'qwen-windows-x64.zip':'qwen-linux-x64.tar.gz';
- const all=JSON.parse(await download('https://api.github.com/repos/'+repo+'/releases?per_page=100'));
+ let all;
+ try{all=JSON.parse(await download('https://api.github.com/repos/'+repo+'/releases?per_page=100'))}
+ catch(e){
+  // GitHub may rate-limit unsigned API calls. Only bootstrap the verified
+  // baseline in that case. Never report an existing installation as current.
+  if(installed)throw e;
+  const version='1.0.0-preview.2';
+  return {version,url:'https://github.com/'+repo+'/releases/download/v'+version+'/'+name,
+   digest:win?'408a8157b97497db955f9414008555a1a6cb4ec6e55676aa33ac83b0463df3ed':'1543dfc2562b520bc03ba483f09d4acc41843f026b4187ccb76c7ea9f4fe58e8'};
+ }
  const choices=all.filter(r=>!r.draft&&r.tag_name.startsWith('v')&&patterns[id].test(r.tag_name.slice(1)))
  .map(r=>({version:r.tag_name.slice(1),asset:r.assets.find(a=>a.name===name)}))
  .filter(r=>r.asset?.digest?.match(/^sha256:[0-9a-f]{64}$/));
@@ -84,7 +93,7 @@ export function engines(restart){
   if(p.checking)return;
   Object.assign(p,{checking:true,updateError:false,updateMessage:'正在查询版本…'});
   try{
-   const c=await candidate(id);
+   const c=await candidate(id,state[id].version);
    if(!c.version)throw Error('no version');
    if(rank(c.version)>rank(state[id].version||(id==='029'?'0.29.6':''))){
     p.updateMessage='正在安装 '+c.version;
