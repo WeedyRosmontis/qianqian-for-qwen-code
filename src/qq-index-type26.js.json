@@ -2,7 +2,7 @@
  "source": "index-Dg1nCRXP.js",
  "target": "qq-index-type26.js",
  "sha256": "08733156459b4734c4cf75aacf3c323e5c16a83272c7a746a1a716829ee61f2f",
- "result": "aece48ced60ce5e64b63fca359962693f801722bf2da4fdf5c0d75dc95f72d90",
+ "result": "3b33cdc878d9ad580332196d48424c67a5d062cb0248b44947b1c9f0a0e19dcb",
  "edits": [
   [
    722822,
@@ -473,6 +473,11 @@
    6780891,
    6780930,
    ",\"sideTask\"],ave=\"draft\\0\",$Fe=e=>`trajectory:${e}"
+  ],
+  [
+   6894492,
+   6894566,
+   ",anchor=O.ownerDocument.createComment(\"qq:panel-slot\");O.insertBefore(anchor,_);return(Hu??document.body).appendChild(_),()=>{if(anchor.parentNode===O)O.replaceChild(_,anchor);else{anchor.remove();O.insertBefore(_,W&&W.parentNode===O?W:null)}}},[Jz,H"
   ],
   [
    7062374,
